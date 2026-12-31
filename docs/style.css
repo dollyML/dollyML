@@ -107,8 +107,6 @@ nav a:hover { background-size: 100% 2px; }
 }
 .project:last-child { border-bottom: 2px solid var(--ink); }
 .project h3 { font-size: clamp(1.5rem, 3vw, 2.125rem); font-weight: 750; font-stretch: 112%; letter-spacing: -.02em; line-height: 1.08; }
-.project img { display: block; width: 100%; height: auto; margin-top: 1rem; border-radius: 1rem; }
-figcaption { margin-top: .5rem; font-size: .875rem; line-height: 1.4; }
 .tech { margin-top: .5rem; font-weight: 650; }
 .tags { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: flex-end; max-width: 15rem; }
 .project.hit { background-size: 100% 100%; color: var(--fg); }
@@ -139,6 +137,8 @@ html:not(.js) dialog:target { display: block; position: fixed; }
 .demo label { display: flex; justify-content: space-between; font-weight: 600; }
 output { font-weight: 750; font-variant-numeric: tabular-nums; }
 input[type=range] { width: 100%; height: 2.75rem; margin: 0; accent-color: var(--ink); cursor: pointer; }
+.photo img { display: block; width: 100%; height: auto; max-height: 30rem; object-fit: cover; border-radius: 1.25rem; }
+.photo figcaption { margin-top: .6rem; font-size: .875rem; line-height: 1.4; }
 .facts h3 { margin-bottom: .5rem; }
 .plain { list-style: none; padding: 0; margin-bottom: 1.5rem; }
 .plain li { padding-block: .45rem; border-top: 1px solid currentColor; }
