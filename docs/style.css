@@ -50,6 +50,7 @@ sup { font-size: .65em; line-height: 0; }
 .layer { padding-block: clamp(3rem, 7vw, 5.5rem); }
 .layer .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem clamp(2rem, 7vw, 6rem); align-items: center; }
 .level { color: var(--accent); font-weight: 650; margin-bottom: .5rem; }
+.role { margin-top: .75rem; }
 .tech { margin-top: 1rem; font-weight: 600; }
 .web { --accent: var(--copper-dark); background: var(--pale); }
 .net { --accent: #8a3a08; background: var(--mist); }
