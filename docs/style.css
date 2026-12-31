@@ -1,0 +1,83 @@
+@font-face {
+  font-family: Archivo;
+  src: url(fonts/archivo.woff2) format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+
+/* La page s'assombrit à mesure qu'on descend vers le matériel. */
+:root {
+  --pale: #edf4f0;
+  --mist: #cfe1d8;
+  --green: #1c5a45;
+  --board: #113d2f;
+  --deep: #0a241c;
+  --copper-dark: #a4490f;
+  --copper: #f0a56b;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--deep);
+  color: var(--deep);
+  font: 400 1.125rem/1.55 Archivo, system-ui, sans-serif;
+}
+.wrap { width: min(100% - 2.5rem, 66rem); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+a { color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+
+h1, h2, h3 { font-stretch: 115%; font-weight: 750; line-height: 1.05; letter-spacing: -.02em; text-wrap: balance; }
+h1 { font-size: clamp(1.75rem, 9.2vw, 5.5rem); }
+h2 { font-size: clamp(1.75rem, 4vw, 2.75rem); }
+h3 { font-size: clamp(1.75rem, 4vw, 2.75rem); margin-bottom: 1rem; }
+
+.hero { --accent: var(--copper-dark); background: #fff; padding-block: 1.5rem clamp(3.5rem, 9vw, 7rem); }
+nav { display: flex; gap: 1.5rem; margin-bottom: clamp(3rem, 9vw, 7rem); font-size: 1rem; }
+nav a { text-decoration: none; padding-block: .5rem; }
+nav a:hover { text-decoration: underline; }
+.name { font-weight: 650; font-size: 1.375rem; margin-bottom: .75rem; }
+.lead { max-width: 38rem; margin-block: 1.75rem 2rem; font-size: 1.25rem; }
+sup { font-size: .65em; line-height: 0; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; }
+.button { background: var(--deep); color: #fff; padding: .8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; }
+.button:hover { background: var(--green); }
+
+.layer { padding-block: clamp(3rem, 7vw, 5.5rem); }
+.layer .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem clamp(2rem, 7vw, 6rem); align-items: center; }
+.level { color: var(--accent); font-weight: 650; margin-bottom: .5rem; }
+.role { margin-top: .75rem; }
+.tech { margin-top: 1rem; font-weight: 600; }
+.web { --accent: var(--copper-dark); background: var(--pale); }
+.net { --accent: #8a3a08; background: var(--mist); }
+.sys { --accent: #ffc79c; background: var(--green); color: #fff; }
+.hw  { --accent: var(--copper); background: var(--board); color: #fff; }
+.deep { --accent: var(--copper); background: var(--deep); color: #fff; padding-block: clamp(3rem, 7vw, 5.5rem); }
+
+svg { display: block; width: 100%; height: auto; }
+.line, .hot, .thick { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+.thick { stroke-width: 12; }
+.fill { fill: currentColor; }
+.hot { stroke: var(--accent); }
+.hotfill { fill: var(--accent); }
+.faint { opacity: .25; }
+.dash { stroke-dasharray: 5 5; }
+.wave { stroke-width: 4; }
+.pwm label { display: block; margin-top: .75rem; font-size: 1rem; }
+.pwm output { font-weight: 650; font-variant-numeric: tabular-nums; }
+.pwm input { width: 100%; height: 1.5rem; margin: .75rem 0 0; accent-color: var(--accent); cursor: pointer; }
+
+dl { margin-top: 2rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+dt { color: var(--accent); font-weight: 650; }
+dd { font-size: 1.25rem; }
+footer h2 { max-width: 18ch; }
+.mail { display: inline-block; margin-block: 1.5rem; font-size: clamp(1.25rem, 3.5vw, 2rem); color: var(--accent); }
+
+@media (max-width: 44rem) {
+  .layer .wrap, dl { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
