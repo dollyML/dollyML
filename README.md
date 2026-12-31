@@ -2,6 +2,8 @@
 
 Étudiant en 3e année de génie informatique à Polytechnique Montréal, je recherche un stage en développement logiciel pour l'été 2027 (mai à août), à Montréal ou en télétravail au Canada.
 
+**Mon portfolio : https://dollyml.github.io/dollyML/**
+
 ## Technologies
 
 C/C++ · Java · Python · TypeScript · Angular · Node.js · SQL · Linux · Git
