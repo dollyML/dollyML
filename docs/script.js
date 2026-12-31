@@ -49,7 +49,6 @@ function show(next) {
       tileOf(previous).focus({ preventScroll: true });
     }
     setNames(to, true);
-    updateWheel();
   };
 
   if (!document.startViewTransition || calm.matches) {
@@ -205,37 +204,6 @@ $('send').addEventListener('click', () => {
     peer.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.3)' }, { transform: 'scale(1)' }], { duration: 350, delay: 850 });
   }
 });
-
-/* ---------- Matériel : signal PWM et roue ---------- */
-
-const wheel = $('wheel');
-wheel.style.transformOrigin = '90px 100px';
-const spin = wheel.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(360deg)' }], { duration: 900, iterations: Infinity });
-spin.pause();
-
-function updateWheel() {
-  const power = Number($('duty').value);
-  if ($('materiel').open && power > 0 && !calm.matches) {
-    spin.playbackRate = power / 100;
-    spin.play();
-  } else {
-    spin.pause();
-  }
-}
-
-function drawSignal() {
-  const power = Number($('duty').value);
-  let path = 'M200 140';
-  for (let x = 200; x < 390; x += 48) {
-    if (power > 0) path += `H${x}V60H${x + 0.48 * power}`;
-    if (power < 100) path += `V140H${x + 48}`;
-  }
-  $('wave').setAttribute('d', path);
-  $('duty-out').textContent = `${power} %`;
-  updateWheel();
-}
-$('duty').addEventListener('input', drawSignal);
-drawSignal();
 
 // Lien direct vers un domaine, par exemple …/#web.
 if (fromHash()) show(fromHash());
