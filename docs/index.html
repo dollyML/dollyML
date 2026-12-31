@@ -8,133 +8,135 @@
 <meta property="og:title" content="Haitam Magdoul, génie informatique">
 <meta property="og:description" content="Stage en développement logiciel, été 2027, à Montréal ou en télétravail au Canada.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c2b22'/%3E%3Cpath d='M4 22h6V10h7v12h5V10h6' fill='none' stroke='%23f0a56b' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232343e8'/%3E%3Cpath d='M4 22h6V10h7v12h5V10h6' fill='none' stroke='%23ffc93c' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-  <div class="wrap">
-    <nav aria-label="Navigation principale">
-      <a href="#projets">Projets</a>
-      <a href="#technologies">Technologies</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <p class="name">Haitam Magdoul</p>
-    <h1>Du navigateur au microcontrôleur.</h1>
-    <p class="lead">Étudiant en 3<sup>e</sup> année de génie informatique à Polytechnique Montréal, je cherche un <strong>stage en développement logiciel pour l'été 2027</strong> (mai à août), à Montréal ou en télétravail au Canada.</p>
-    <p class="actions">
-      <a class="button" href="mailto:haitam.magdoul.poly@gmail.com">M'écrire</a>
-      <a href="https://www.linkedin.com/in/haitam-magdoul">LinkedIn</a>
-      <a href="https://github.com/dollyML">GitHub</a>
-    </p>
-  </div>
+<header class="wrap top">
+  <a class="name" href="#accueil">Haitam Magdoul</a>
+  <nav aria-label="Navigation principale"><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main>
-  <div id="projets">
-    <h2 class="sr">Projets</h2>
+  <section class="wrap hero" id="accueil">
+    <h1>Du navigateur au microcontrôleur.</h1>
+    <div>
+      <p>Étudiant en 3<sup>e</sup> année de génie informatique à Polytechnique Montréal, je cherche un <strong>stage en développement logiciel pour l'été 2027</strong>, à Montréal ou en télétravail au Canada.</p>
+      <p class="row"><a class="btn solid" href="mailto:haitam.magdoul.poly@gmail.com">M'écrire <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="https://www.linkedin.com/in/haitam-magdoul">LinkedIn</a><a class="btn ghost" href="https://github.com/dollyML">GitHub</a></p>
+    </div>
+  </section>
 
-    <section class="layer web">
-      <div class="wrap">
-        <div>
-          <p class="level">Navigateur</p>
-          <h3>Jeu Web 2D</h3>
-          <p>Application Web réalisée en équipe de 6 avec Angular, Node.js et WebSockets, environ 17 000 lignes de code.</p>
-          <p class="role">Mon rôle : j'étais responsable du côté serveur, soit la logique du jeu, la base de données et le déploiement.</p>
-          <p class="tech">Angular, Node.js, WebSockets</p>
-        </div>
-        <svg viewBox="0 0 320 160" aria-hidden="true">
-          <rect class="line" x="20" y="10" width="280" height="140" rx="8"/>
-          <path class="line" d="M20 34h280"/>
-          <circle class="fill" cx="34" cy="22" r="3"/><circle class="fill" cx="45" cy="22" r="3"/><circle class="fill" cx="56" cy="22" r="3"/>
-          <path class="line faint" d="M58 34v116M96 34v116M134 34v116M172 34v116M210 34v116M248 34v116M20 72h280M20 110h280"/>
-          <path class="fill faint" d="M96 72h38v38H96zM210 34h38v38h-38zM172 110h38v40h-38z"/>
-          <path class="hot dash" d="M77 130V53h114v38h76"/>
-          <circle class="hotfill" cx="77" cy="130" r="9"/><circle class="fill" cx="267" cy="91" r="9"/>
-        </svg>
-      </div>
-    </section>
+  <section class="wrap" id="competences">
+    <div class="section-head"><h2>Compétences</h2><p>Choisissez un domaine pour entrer dedans.</p></div>
+    <div class="tiles">
+      <a class="tile web" href="#web" aria-haspopup="dialog">
+        <svg class="art" viewBox="40 40 360 300" aria-hidden="true"><path fill="#fff" d="M60 70h330v240H60z"/><path fill="#c9d3ff" d="M60 70h330v40H60z"/><circle cx="84" cy="90" r="7" fill="#ff6a4d"/><circle cx="108" cy="90" r="7" fill="#ffc93c"/><circle cx="132" cy="90" r="7" fill="#0f5a47"/><path fill="#ffc93c" d="M88 138h122v142H88z"/><path fill="#ff6a4d" d="M88 280l52-70 34 42 16-18 20 26v20z"/><path fill="#17142a" d="M234 142h124v18H234zM234 172h84v18h-84z"/><rect x="234" y="232" width="112" height="46" rx="23" fill="#2343e8"/><path class="move" fill="#17142a" stroke="#fff" stroke-width="5" stroke-linejoin="round" d="M312 250l64 26-28 10-11 28z"/></svg>
+        <span class="tile-text"><strong>Web</strong><span>Interfaces, serveur et données</span></span>
+        <span class="plus" aria-hidden="true"></span>
+      </a>
+      <a class="tile logiciel" href="#logiciel" aria-haspopup="dialog">
+        <svg class="art" viewBox="40 40 360 300" aria-hidden="true"><g class="bars" fill="#17142a"><path d="M50 230h44v110H50z"/><path fill="#fff" d="M106 180h44v160h-44z"/><path d="M162 260h44v80h-44z"/><path fill="#ffc93c" d="M218 110h44v230h-44z"/><path d="M274 200h44v140h-44z"/><path fill="#fff" d="M330 60h44v280h-44z"/></g></svg>
+        <span class="tile-text"><strong>Logiciel</strong><span>Langages, objets et algorithmes</span></span>
+        <span class="plus" aria-hidden="true"></span>
+      </a>
+      <a class="tile systeme" href="#systeme" aria-haspopup="dialog">
+        <svg class="art" viewBox="40 40 360 300" aria-hidden="true"><g stroke="#7fd1b5" stroke-width="6"><path d="M220 185L90 95M220 185L350 90M220 185L110 300M220 185L345 290"/></g><path fill="#fff" d="M165 120h110v130H165z"/><path fill="#17142a" d="M180 138h80v20h-80zM180 172h80v20h-80zM180 206h80v20h-80z"/><g fill="#ffc93c"><circle cx="248" cy="148" r="5"/><circle cx="248" cy="182" r="5"/><circle cx="248" cy="216" r="5"/></g><circle cx="90" cy="95" r="36" fill="#ffc93c"/><circle cx="350" cy="90" r="30" fill="#ff6a4d"/><circle cx="110" cy="300" r="30" fill="#ff6a4d"/><circle cx="345" cy="290" r="38" fill="#7fd1b5"/></svg>
+        <span class="tile-text"><strong>Systèmes et réseaux</strong><span>Linux, concurrence et communication</span></span>
+        <span class="plus" aria-hidden="true"></span>
+      </a>
+      <a class="tile materiel" href="#materiel" aria-haspopup="dialog">
+        <svg class="art" viewBox="40 40 360 300" aria-hidden="true"><g fill="#17142a"><path d="M130 60h24v260h-24zM178 60h24v260h-24zM226 60h24v260h-24zM274 60h24v260h-24z"/><path d="M84 106h260v24H84zM84 154h260v24H84zM84 202h260v24H84zM84 250h260v24H84z"/></g><rect x="110" y="86" width="208" height="208" rx="14" fill="#17142a"/><rect x="138" y="114" width="152" height="152" rx="6" fill="#ff6a4d"/><path class="move" fill="none" stroke="#fff" stroke-width="10" d="M150 214h22v-48h30v48h26v-48h30v48h20"/><circle cx="132" cy="108" r="7" fill="#ffc93c"/></svg>
+        <span class="tile-text"><strong>Matériel</strong><span>Robotique et microcontrôleurs</span></span>
+        <span class="plus" aria-hidden="true"></span>
+      </a>
+    </div>
+  </section>
 
-    <section class="layer net">
-      <div class="wrap">
-        <div>
-          <p class="level">Réseau</p>
-          <h3>Chat Java</h3>
-          <p>Application de clavardage client-serveur, avec communications TCP et gestion de fils d'exécution (threads).</p>
-          <p class="tech">Java, TCP, threads</p>
-        </div>
-        <svg viewBox="0 0 320 160" aria-hidden="true">
-          <path class="line" d="M40 10v140M160 10v140M280 10v140"/>
-          <path class="hot" d="M40 32l111 18m-9-6 9 6-10 4"/>
-          <path class="line" d="M160 54l118 18m-9-6 9 6-10 4"/>
-          <path class="hot" d="M280 92l-111 18m9-6-9 6 10 4"/>
-          <path class="line" d="M160 114l-118 18m9-6-9 6 10 4"/>
-          <rect class="fill" x="153" y="42" width="14" height="80" rx="3"/>
-        </svg>
-      </div>
-    </section>
-
-    <section class="layer sys">
-      <div class="wrap">
-        <div>
-          <p class="level">Système</p>
-          <h3>Système concurrent en C</h3>
-          <p>Programmation concurrente sous Linux avec l'API POSIX.</p>
-          <p class="tech">C, Linux, POSIX</p>
-        </div>
-        <svg viewBox="0 0 320 160" aria-hidden="true">
-          <path class="line faint" d="M20 30h280M20 63h280M20 96h280M20 129h280"/>
-          <path class="thick" d="M20 30h60M180 63h10M20 96h30M190 129h40M280 129h20M240 30h60M80 63h20"/>
-          <path class="thick hot" d="M80 30h50M130 63h50M180 96h50M230 129h50"/>
-          <path class="line dash" d="M130 30v33M180 63v33M230 96v33"/>
-        </svg>
-      </div>
-    </section>
-
-    <section class="layer hw">
-      <div class="wrap">
-        <div>
-          <p class="level">Matériel</p>
-          <h3>Robot en C++</h3>
-          <p>Robot programmé en C++ sur microcontrôleur ATmega324PA, avec PWM et interruptions.</p>
-          <p class="role">Mon rôle : au sein de l'équipe, j'étais responsable des moteurs, de la communication et de la logique de parcours, le «&nbsp;cerveau&nbsp;» du robot.</p>
-          <p class="tech">C++, ATmega324PA, PWM</p>
-        </div>
-        <div class="pwm">
-          <svg viewBox="0 0 320 110" aria-hidden="true">
-            <path class="line faint" d="M10 20h300M10 90h300"/>
-            <path id="wave" class="hot wave" d="M10 90V20H46V90H70V20H106V90H130V20H166V90H190V20H226V90H250V20H286V90H310"/>
-          </svg>
-          <label for="duty">Signal PWM, rapport cyclique : <output id="value" for="duty">60 %</output></label>
-          <input id="duty" type="range" min="5" max="95" step="5" value="60">
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <section id="technologies" class="deep">
-    <div class="wrap">
-      <h2>Technologies</h2>
-      <dl>
-        <div><dt>Langages</dt><dd>C/C++, Java, Python, TypeScript, SQL</dd></div>
-        <div><dt>Web</dt><dd>Angular, Node.js</dd></div>
-        <div><dt>Outils</dt><dd>Linux, Git</dd></div>
-      </dl>
+  <section class="wrap" id="projets">
+    <div class="section-head"><h2>Projets</h2></div>
+    <div class="projects">
+      <article class="project web" id="jeu">
+        <h3>Jeu Web 2D</h3>
+        <div><p>Un jeu jouable dans le navigateur, réalisé en équipe de 6, d'environ 17 000 lignes de code. J'étais responsable du côté serveur : la logique du jeu, la base de données et le déploiement.</p><p class="tech">Angular, Node.js, WebSockets</p></div>
+        <p class="tags"><a class="btn ghost small" data-open href="#web">Web</a><a class="btn ghost small" data-open href="#logiciel">Logiciel</a></p>
+      </article>
+      <article class="project materiel" id="robot">
+        <h3>Robot en C++</h3>
+        <div><p>Un robot programmé sur microcontrôleur. Au sein de l'équipe, j'étais responsable des moteurs, de la communication et de la logique de parcours, le «&nbsp;cerveau&nbsp;» du robot.</p><p class="tech">C++, ATmega324PA</p></div>
+        <p class="tags"><a class="btn ghost small" data-open href="#materiel">Matériel</a></p>
+      </article>
+      <article class="project logiciel" id="chat">
+        <h3>Chat Java</h3>
+        <div><p>Une application de clavardage où plusieurs personnes discutent en même temps par l'intermédiaire d'un serveur.</p><p class="tech">Java, TCP, threads</p></div>
+        <p class="tags"><a class="btn ghost small" data-open href="#systeme">Systèmes et réseaux</a><a class="btn ghost small" data-open href="#logiciel">Logiciel</a></p>
+      </article>
+      <article class="project systeme" id="concurrent">
+        <h3>Système concurrent en C</h3>
+        <div><p>Un programme où plusieurs tâches s'exécutent en parallèle sous Linux.</p><p class="tech">C, Linux, POSIX</p></div>
+        <p class="tags"><a class="btn ghost small" data-open href="#systeme">Systèmes et réseaux</a></p>
+      </article>
     </div>
   </section>
 </main>
 
-<footer id="contact" class="deep">
+<footer id="contact">
   <div class="wrap">
     <h2>Un stage à pourvoir pour l'été 2027 ?</h2>
     <p><a class="mail" href="mailto:haitam.magdoul.poly@gmail.com">haitam.magdoul.poly@<wbr>gmail.com</a></p>
-    <p class="actions">
-      <a href="https://www.linkedin.com/in/haitam-magdoul">LinkedIn</a>
-      <a href="https://github.com/dollyML">GitHub</a>
-    </p>
+    <p class="row"><a class="btn ghost" href="https://www.linkedin.com/in/haitam-magdoul">LinkedIn</a><a class="btn ghost" href="https://github.com/dollyML">GitHub</a></p>
   </div>
 </footer>
+
+<dialog id="web" class="panel web" aria-labelledby="web-t">
+  <div class="wrap">
+    <div class="panel-bar"><a class="btn ghost" data-close href="#competences">Fermer</a><a class="btn ghost" data-swap href="#logiciel">Logiciel <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="panel-head"><div><h2 id="web-t">Web</h2><p>Je crée des interfaces simples et agréables, et le serveur qui les fait vivre.</p>
+      <ul class="skills"><li>TypeScript</li><li>Angular</li><li>Node.js</li><li>SQL</li><li>HTML et CSS</li></ul></div><svg class="art" viewBox="40 40 360 300" aria-hidden="true"><path fill="#fff" d="M60 70h330v240H60z"/><path fill="#c9d3ff" d="M60 70h330v40H60z"/><circle cx="84" cy="90" r="7" fill="#ff6a4d"/><circle cx="108" cy="90" r="7" fill="#ffc93c"/><circle cx="132" cy="90" r="7" fill="#0f5a47"/><path fill="#ffc93c" d="M88 138h122v142H88z"/><path fill="#ff6a4d" d="M88 280l52-70 34 42 16-18 20 26v20z"/><path fill="#17142a" d="M234 142h124v18H234zM234 172h84v18h-84z"/><rect x="234" y="232" width="112" height="46" rx="23" fill="#2343e8"/><path class="move" fill="#17142a" stroke="#fff" stroke-width="5" stroke-linejoin="round" d="M312 250l64 26-28 10-11 28z"/></svg></div>
+    <div class="panel-body">
+      <div class="demo"><h3>Dessinez un bouton</h3><div class="stage"><button type="button" id="sample">Essayez-moi</button></div>
+<label for="radius">Arrondi <output id="radius-out" for="radius">28 px</output></label><input id="radius" type="range" min="0" max="36" value="28">
+<div class="swatches" role="group" aria-label="Couleur du bouton"><button type="button" data-bg="#ffc93c" data-ink="#17142a" aria-label="Jaune" aria-pressed="true"></button><button type="button" data-bg="#ff6a4d" data-ink="#17142a" aria-label="Corail" aria-pressed="false"></button><button type="button" data-bg="#0f5a47" data-ink="#ffffff" aria-label="Vert" aria-pressed="false"></button></div></div>
+      <div class="facts"><h3>Cours réussi</h3><ul class="plain"><li>Conception d'applications Web</li></ul><h3>Suivi à l'automne 2026</h3><ul class="plain"><li>Fichiers et bases de données</li></ul><h3>Projet</h3><ul class="plain"><li><a data-project href="#jeu">Jeu Web 2D</a></li></ul></div>
+    </div>
+  </div>
+</dialog>
+<dialog id="logiciel" class="panel logiciel" aria-labelledby="logiciel-t">
+  <div class="wrap">
+    <div class="panel-bar"><a class="btn ghost" data-close href="#competences">Fermer</a><a class="btn ghost" data-swap href="#systeme">Systèmes et réseaux <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="panel-head"><div><h2 id="logiciel-t">Logiciel</h2><p>J'écris du code clair et bien structuré, et je choisis l'algorithme qui convient au problème.</p>
+      <ul class="skills"><li>C++</li><li>Java</li><li>Python</li><li>Git</li></ul></div><svg class="art" viewBox="40 40 360 300" aria-hidden="true"><g class="bars" fill="#17142a"><path d="M50 230h44v110H50z"/><path fill="#fff" d="M106 180h44v160h-44z"/><path d="M162 260h44v80h-44z"/><path fill="#ffc93c" d="M218 110h44v230h-44z"/><path d="M274 200h44v140h-44z"/><path fill="#fff" d="M330 60h44v280h-44z"/></g></svg></div>
+    <div class="panel-body">
+      <div class="demo"><h3>Regardez un tri travailler</h3><div class="stage sort" id="sort" role="img" aria-label="Barres de hauteurs différentes à trier"></div>
+<div class="row"><button type="button" class="btn" id="run">Trier</button><button type="button" class="btn ghost" id="mix">Mélanger</button></div></div>
+      <div class="facts"><h3>Cours réussis</h3><ul class="plain"><li>Programmation orientée objet avancée</li><li>Structures de données et algorithmes</li><li>Introduction à la programmation</li></ul><h3>Projets</h3><ul class="plain"><li><a data-project href="#jeu">Jeu Web 2D</a></li><li><a data-project href="#chat">Chat Java</a></li></ul></div>
+    </div>
+  </div>
+</dialog>
+<dialog id="systeme" class="panel systeme" aria-labelledby="systeme-t">
+  <div class="wrap">
+    <div class="panel-bar"><a class="btn ghost" data-close href="#competences">Fermer</a><a class="btn ghost" data-swap href="#materiel">Matériel <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="panel-head"><div><h2 id="systeme-t">Systèmes et réseaux</h2><p>Je fais travailler plusieurs tâches en même temps et communiquer des programmes entre eux.</p>
+      <ul class="skills"><li>C</li><li>Linux</li><li>POSIX</li><li>TCP</li><li>Threads</li></ul></div><svg class="art" viewBox="40 40 360 300" aria-hidden="true"><g stroke="#7fd1b5" stroke-width="6"><path d="M220 185L90 95M220 185L350 90M220 185L110 300M220 185L345 290"/></g><path fill="#fff" d="M165 120h110v130H165z"/><path fill="#17142a" d="M180 138h80v20h-80zM180 172h80v20h-80zM180 206h80v20h-80z"/><g fill="#ffc93c"><circle cx="248" cy="148" r="5"/><circle cx="248" cy="182" r="5"/><circle cx="248" cy="216" r="5"/></g><circle cx="90" cy="95" r="36" fill="#ffc93c"/><circle cx="350" cy="90" r="30" fill="#ff6a4d"/><circle cx="110" cy="300" r="30" fill="#ff6a4d"/><circle cx="345" cy="290" r="38" fill="#7fd1b5"/></svg></div>
+    <div class="panel-body">
+      <div class="demo"><h3>Envoyez un message</h3><div class="stage"><svg viewBox="0 0 400 200" role="img" aria-label="Un client relié à un serveur, lui-même relié à deux autres clients"><path d="M60 100h140M200 100l140-60M200 100l140 60" stroke="#17142a" stroke-width="3"/><g id="msgs" fill="#ff6a4d"><circle r="9" cx="60" cy="100"/><circle r="9" cx="200" cy="100"/><circle r="9" cx="200" cy="100"/></g><circle cx="60" cy="100" r="28" fill="#ffc93c"/><rect x="168" y="62" width="64" height="76" rx="6" fill="#17142a"/><path d="M180 80h40M180 100h40M180 120h40" stroke="#7fd1b5" stroke-width="6"/><circle class="peer" cx="340" cy="40" r="26" fill="#7fd1b5"/><circle class="peer" cx="340" cy="160" r="26" fill="#7fd1b5"/><g font-size="15" font-weight="600" fill="#17142a" text-anchor="middle"><text x="60" y="152">Vous</text><text x="200" y="162">Serveur</text></g></svg></div>
+<div class="row"><button type="button" class="btn" id="send">Envoyer</button><p id="count" role="status">Aucun message envoyé</p></div></div>
+      <div class="facts"><h3>Suivis à l'automne 2026</h3><ul class="plain"><li>Noyau d'un système d'exploitation</li><li>Réseaux informatiques</li></ul><h3>Projets</h3><ul class="plain"><li><a data-project href="#chat">Chat Java</a></li><li><a data-project href="#concurrent">Système concurrent en C</a></li></ul></div>
+    </div>
+  </div>
+</dialog>
+<dialog id="materiel" class="panel materiel" aria-labelledby="materiel-t">
+  <div class="wrap">
+    <div class="panel-bar"><a class="btn ghost" data-close href="#competences">Fermer</a><a class="btn ghost" data-swap href="#web">Web <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="panel-head"><div><h2 id="materiel-t">Matériel</h2><p>Je programme au plus près de la machine, jusqu'à faire rouler un robot.</p>
+      <ul class="skills"><li>C++</li><li>Microcontrôleurs</li><li>PWM</li><li>Interruptions</li></ul></div><svg class="art" viewBox="40 40 360 300" aria-hidden="true"><g fill="#17142a"><path d="M130 60h24v260h-24zM178 60h24v260h-24zM226 60h24v260h-24zM274 60h24v260h-24z"/><path d="M84 106h260v24H84zM84 154h260v24H84zM84 202h260v24H84zM84 250h260v24H84z"/></g><rect x="110" y="86" width="208" height="208" rx="14" fill="#17142a"/><rect x="138" y="114" width="152" height="152" rx="6" fill="#ff6a4d"/><path class="move" fill="none" stroke="#fff" stroke-width="10" d="M150 214h22v-48h30v48h26v-48h30v48h20"/><circle cx="132" cy="108" r="7" fill="#ffc93c"/></svg></div>
+    <div class="panel-body">
+      <div class="demo"><h3>Faites tourner la roue</h3><div class="stage"><svg viewBox="0 0 400 200" aria-hidden="true"><g id="wheel"><circle cx="90" cy="100" r="74" fill="#17142a"/><circle cx="90" cy="100" r="48" fill="#ffc93c"/><path d="M90 52v96M42 100h96" stroke="#17142a" stroke-width="12"/><circle cx="90" cy="100" r="15" fill="#ff6a4d"/></g><path id="wave" fill="none" stroke="#17142a" stroke-width="6" stroke-linejoin="round"/></svg></div>
+<label for="duty">Puissance du moteur <output id="duty-out" for="duty">40 %</output></label><input id="duty" type="range" min="0" max="100" step="5" value="40"></div>
+      <div class="facts"><h3>Cours réussis</h3><ul class="plain"><li>Projet initial de système embarqué</li><li>Architecture des micro-ordinateurs</li><li>Conception de systèmes numériques</li></ul><h3>Projet</h3><ul class="plain"><li><a data-project href="#robot">Robot en C++</a></li></ul></div>
+    </div>
+  </div>
+</dialog>
 <script src="script.js"></script>
 </body>
 </html>
