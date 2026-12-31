@@ -107,6 +107,8 @@ nav a:hover { background-size: 100% 2px; }
 }
 .project:last-child { border-bottom: 2px solid var(--ink); }
 .project h3 { font-size: clamp(1.5rem, 3vw, 2.125rem); font-weight: 750; font-stretch: 112%; letter-spacing: -.02em; line-height: 1.08; }
+.project img { display: block; width: 100%; height: auto; margin-top: 1rem; border-radius: 1rem; }
+figcaption { margin-top: .5rem; font-size: .875rem; line-height: 1.4; }
 .tech { margin-top: .5rem; font-weight: 650; }
 .tags { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: flex-end; max-width: 15rem; }
 .project.hit { background-size: 100% 100%; color: var(--fg); }
